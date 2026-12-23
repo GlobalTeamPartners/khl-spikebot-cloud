@@ -1,0 +1,905 @@
+{
+  "Зыков": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 8,
+    "streak_momentum": 1.0
+  },
+  "Глотов": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 2.5,
+    "goals": 6,
+    "streak_momentum": 1.0
+  },
+  "Грицюк": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 3.1,
+    "goals": 7,
+    "streak_momentum": 1.0
+  },
+  "Хайруллин": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 2.8,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Чебыкин": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 1.8,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Короткий": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 1.5,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Зайцев": {
+    "team": "СКА",
+    "role": "защитник",
+    "avg_shots": 1.4,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Шакиров": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 1.8,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Чивилёв": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 1.7,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Сафин": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Джозефс": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Савчик": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 1.4,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Беляев": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 1.3,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Березин": {
+    "team": "Лада",
+    "role": "защитник",
+    "avg_shots": 1.5,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Абросимов": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 2.0,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Иванцов": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 1.9,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Квочко": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 1.6,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Попугаев": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Подшивалов": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 1.5,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Калдис": {
+    "team": "Северсталь",
+    "role": "защитник",
+    "avg_shots": 1.8,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Грегуар": {
+    "team": "Северсталь",
+    "role": "защитник",
+    "avg_shots": 1.9,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Грудинин": {
+    "team": "Северсталь",
+    "role": "защитник",
+    "avg_shots": 1.2,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Думбадзе": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 1.7,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Каюмов": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Иванов": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 2.1,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Гернат": {
+    "team": "Локомотив",
+    "role": "защитник",
+    "avg_shots": 2.0,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Сергеев": {
+    "team": "Локомотив",
+    "role": "защитник",
+    "avg_shots": 1.6,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Черепанов": {
+    "team": "Локомотив",
+    "role": "защитник",
+    "avg_shots": 1.3,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Елесин": {
+    "team": "Локомотив",
+    "role": "защитник",
+    "avg_shots": 1.5,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Морозов": {
+    "team": "Спартак",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 6,
+    "streak_momentum": 1.0
+  },
+  "Мальцев": {
+    "team": "Спартак",
+    "role": "нападающий",
+    "avg_shots": 2.5,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Чайковски": {
+    "team": "Спартак",
+    "role": "защитник",
+    "avg_shots": 2.1,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Вишневский": {
+    "team": "Спартак",
+    "role": "защитник",
+    "avg_shots": 1.7,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "О'Делл": {
+    "team": "Динамо М",
+    "role": "нападающий",
+    "avg_shots": 2.7,
+    "goals": 6,
+    "streak_momentum": 1.0
+  },
+  "Пакетт": {
+    "team": "Динамо М",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Нестеров": {
+    "team": "ЦСКА",
+    "role": "защитник",
+    "avg_shots": 2.3,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Окулов": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 2.5,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Галимов": {
+    "team": "Ак Барс",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 7,
+    "streak_momentum": 1.0
+  },
+  "Петан": {
+    "team": "Ак Барс",
+    "role": "нападающий",
+    "avg_shots": 2.9,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Миллер": {
+    "team": "Ак Барс",
+    "role": "защитник",
+    "avg_shots": 1.9,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Игумнов": {
+    "team": "Авангард",
+    "role": "нападающий",
+    "avg_shots": 1.8,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Кэмпфер": {
+    "team": "Трактор",
+    "role": "защитник",
+    "avg_shots": 2.2,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Михайлис": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 2.8,
+    "goals": 5,
+    "streak_momentum": 1.0
+  },
+  "Уилсон": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 2.7,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Пресс": {
+    "team": "Металлург Мг",
+    "role": "защитник",
+    "avg_shots": 2.4,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Хафизуллин": {
+    "team": "Салават Юлаев",
+    "role": "защитник",
+    "avg_shots": 1.6,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Линч": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Кагарлицкий": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 2.3,
+    "goals": 4,
+    "streak_momentum": 1.0
+  },
+  "Конюшков": {
+    "team": "Торпедо",
+    "role": "защитник",
+    "avg_shots": 1.8,
+    "goals": 1,
+    "streak_momentum": 1.0
+  },
+  "Меркли": {
+    "team": "Автомобилист",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 3,
+    "streak_momentum": 1.0
+  },
+  "Эберт": {
+    "team": "Автомобилист",
+    "role": "защитник",
+    "avg_shots": 2.2,
+    "goals": 2,
+    "streak_momentum": 1.0
+  },
+  "Исаев": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 1.6,
+    "goals": 0,
+    "streak_momentum": 0.5
+  },
+  "Никишин": {
+    "team": "СКА",
+    "role": "защитник",
+    "avg_shots": 3.4,
+    "goals": 4,
+    "streak_momentum": 1.67
+  },
+  "Кугрышев": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 5,
+    "streak_momentum": 2.0
+  },
+  "Менелл": {
+    "team": "Динамо М",
+    "role": "защитник",
+    "avg_shots": 2.44,
+    "goals": 3,
+    "streak_momentum": 1.3
+  },
+  "Дер-Аргучинцев": {
+    "team": "Трактор",
+    "role": "нападающий",
+    "avg_shots": 2.44,
+    "goals": 5,
+    "streak_momentum": 1.3
+  },
+  "Мэйсек": {
+    "team": "Автомобилист",
+    "role": "нападающий",
+    "avg_shots": 3.2,
+    "goals": 8,
+    "streak_momentum": 1.33
+  },
+  "Джонсон": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Артамонов": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Фирстов": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 6,
+    "streak_momentum": 1.2
+  },
+  "Деанджело": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 0,
+    "streak_momentum": 2.0
+  },
+  "Сошников": {
+    "team": "Адмирал",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Фьоре": {
+    "team": "Адмирал",
+    "role": "нападающий",
+    "avg_shots": 2.36,
+    "goals": 5,
+    "streak_momentum": 1.36
+  },
+  "Тянулин": {
+    "team": "ХК Сочи",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Ремпал": {
+    "team": "Салават Юлаев",
+    "role": "нападающий",
+    "avg_shots": 3.52,
+    "goals": 5,
+    "streak_momentum": 2.0
+  },
+  "Тодд": {
+    "team": "Салават Юлаев",
+    "role": "нападающий",
+    "avg_shots": 3.08,
+    "goals": 5,
+    "streak_momentum": 1.92
+  },
+  "Вей": {
+    "team": "Авангард",
+    "role": "нападающий",
+    "avg_shots": 2.88,
+    "goals": 7,
+    "streak_momentum": 1.54
+  },
+  "Шарипзянов": {
+    "team": "Авангард",
+    "role": "защитник",
+    "avg_shots": 2.82,
+    "goals": 4,
+    "streak_momentum": 1.59
+  },
+  "Абрамов": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 3.4,
+    "goals": 11,
+    "streak_momentum": 1.67
+  },
+  "Полтапов": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 2.68,
+    "goals": 7,
+    "streak_momentum": 1.15
+  },
+  "Энас": {
+    "team": "Динамо Мн",
+    "role": "нападающий",
+    "avg_shots": 2.6,
+    "goals": 0,
+    "streak_momentum": 2.0
+  },
+  "Мерфи": {
+    "team": "Сибирь",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Белоусов": {
+    "team": "Сибирь",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Завгородний": {
+    "team": "Адмирал",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Лещенко": {
+    "team": "Нефтехимик",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Волк": {
+    "team": "Автомобилист",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Березкин": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 2.8,
+    "goals": 6,
+    "streak_momentum": 1.6
+  },
+  "Прохоркин": {
+    "team": "Авангард",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 0,
+    "streak_momentum": 2.0
+  },
+  "Семенов": {
+    "team": "Ак Барс",
+    "role": "нападающий",
+    "avg_shots": 2.72,
+    "goals": 6,
+    "streak_momentum": 1.67
+  },
+  "Броадхёрст": {
+    "team": "Амур",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 0,
+    "streak_momentum": 1.5
+  },
+  "Шипачев": {
+    "team": "Динамо Минск",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Кравцов": {
+    "team": "Трактор",
+    "role": "нападающий",
+    "avg_shots": 3.23,
+    "goals": 7,
+    "streak_momentum": 1.32
+  },
+  "Панюков": {
+    "team": "Барыс",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 3,
+    "streak_momentum": 2.0
+  },
+  "Голышев": {
+    "team": "Автомобилист",
+    "role": "нападающий",
+    "avg_shots": 3.41,
+    "goals": 7,
+    "streak_momentum": 1.23
+  },
+  "Шевченко": {
+    "team": "Амур",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Дергачев": {
+    "team": "Нефтехимик",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Гуськов": {
+    "team": "ХК Сочи",
+    "role": "нападающий",
+    "avg_shots": 2.52,
+    "goals": 1,
+    "streak_momentum": 1.25
+  },
+  "Каменев": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 2.36,
+    "goals": 5,
+    "streak_momentum": 1.36
+  },
+  "Хэмилтон": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Юрчо": {
+    "team": "Куньлунь РС",
+    "role": "нападающий",
+    "avg_shots": 2.56,
+    "goals": 2,
+    "streak_momentum": 1.82
+  },
+  "Ружичка": {
+    "team": "Спартак",
+    "role": "нападающий",
+    "avg_shots": 3.32,
+    "goals": 7,
+    "streak_momentum": 1.72
+  },
+  "Летунов": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 2.36,
+    "goals": 2,
+    "streak_momentum": 1.36
+  },
+  "Алтыбармакян": {
+    "team": "Лада",
+    "role": "нападающий",
+    "avg_shots": 2.52,
+    "goals": 2,
+    "streak_momentum": 1.25
+  },
+  "Веккьоне": {
+    "team": "Куньлунь РС",
+    "role": "нападающий",
+    "avg_shots": 2.72,
+    "goals": 2,
+    "streak_momentum": 1.67
+  },
+  "Пилипенко": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 3.66,
+    "goals": 11,
+    "streak_momentum": 1.51
+  },
+  "Аймурзин": {
+    "team": "Северсталь",
+    "role": "нападающий",
+    "avg_shots": 3.17,
+    "goals": 8,
+    "streak_momentum": 1.35
+  },
+  "Попов": {
+    "team": "ХК Сочи",
+    "role": "нападающий",
+    "avg_shots": 2.56,
+    "goals": 1,
+    "streak_momentum": 1.82
+  },
+  "Митякин": {
+    "team": "Нефтехимик",
+    "role": "нападающий",
+    "avg_shots": 2.2,
+    "goals": 1,
+    "streak_momentum": 1.5
+  },
+  "Григоренко": {
+    "team": "СКА",
+    "role": "нападающий",
+    "avg_shots": 3.18,
+    "goals": 2,
+    "streak_momentum": 1.84
+  },
+  "Гутик": {
+    "team": "Адмирал",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Светлаков": {
+    "team": "Трактор",
+    "role": "нападающий",
+    "avg_shots": 2.4,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Орехов": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 2.92,
+    "goals": 1,
+    "streak_momentum": 2.0
+  },
+  "Волков": {
+    "team": "Динамо Минск",
+    "role": "нападающий",
+    "avg_shots": 2.98,
+    "goals": 2,
+    "streak_momentum": 1.47
+  },
+  "Хафизов": {
+    "team": "ХК Сочи",
+    "role": "нападающий",
+    "avg_shots": 2.49,
+    "goals": 3,
+    "streak_momentum": 1.27
+  },
+  "Ливо": {
+    "team": "Салават Юлаев",
+    "role": "нападающий",
+    "avg_shots": 4.4,
+    "goals": 10,
+    "streak_momentum": 1.5
+  },
+  "Хмелевский": {
+    "team": "Салават Юлаев",
+    "role": "нападающий",
+    "avg_shots": 3.7,
+    "goals": 10,
+    "streak_momentum": 1.1
+  },
+  "Гальченюк": {
+    "team": "Амур",
+    "role": "нападающий",
+    "avg_shots": 2.85,
+    "goals": 4,
+    "streak_momentum": 1.56
+  },
+  "Силантьев": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 2.91,
+    "goals": 7,
+    "streak_momentum": 1.52
+  },
+  "Плотников": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 3.18,
+    "goals": 9,
+    "streak_momentum": 1.34
+  },
+  "Шабанов": {
+    "team": "Трактор",
+    "role": "нападающий",
+    "avg_shots": 3.99,
+    "goals": 11,
+    "streak_momentum": 1.34
+  },
+  "Голдобин": {
+    "team": "Спартак",
+    "role": "нападающий",
+    "avg_shots": 4.12,
+    "goals": 11,
+    "streak_momentum": 1.28
+  },
+  "Бек": {
+    "team": "Сибирь",
+    "role": "нападающий",
+    "avg_shots": 3.33,
+    "goals": 5,
+    "streak_momentum": 0.88
+  },
+  "Шалунов": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 3.7,
+    "goals": 5,
+    "streak_momentum": 1.48
+  },
+  "Радулов": {
+    "team": "Локомотив",
+    "role": "нападающий",
+    "avg_shots": 3.92,
+    "goals": 11,
+    "streak_momentum": 1.03
+  },
+  "Атанасов": {
+    "team": "Торпедо",
+    "role": "нападающий",
+    "avg_shots": 3.43,
+    "goals": 12,
+    "streak_momentum": 0.85
+  },
+  "Белозеров": {
+    "team": "Нефтехимик",
+    "role": "нападающий",
+    "avg_shots": 3.7,
+    "goals": 9,
+    "streak_momentum": 1.48
+  },
+  "Порядин": {
+    "team": "Спартак",
+    "role": "нападающий",
+    "avg_shots": 3.9,
+    "goals": 13,
+    "streak_momentum": 1.03
+  },
+  "Буше": {
+    "team": "Авангард",
+    "role": "нападающий",
+    "avg_shots": 4.99,
+    "goals": 16,
+    "streak_momentum": 1.0
+  },
+  "Ткачев": {
+    "team": "Авангард",
+    "role": "нападающий",
+    "avg_shots": 3.45,
+    "goals": 8,
+    "streak_momentum": 1.21
+  },
+  "Соркин": {
+    "team": "ЦСКА",
+    "role": "нападающий",
+    "avg_shots": 3.78,
+    "goals": 13,
+    "streak_momentum": 1.07
+  },
+  "Яшкин": {
+    "team": "Ак Барс",
+    "role": "нападающий",
+    "avg_shots": 4.23,
+    "goals": 13,
+    "streak_momentum": 1.24
+  },
+  "Барабанов": {
+    "team": "Ак Барс",
+    "role": "нападающий",
+    "avg_shots": 3.5,
+    "goals": 8,
+    "streak_momentum": 1.18
+  },
+  "Шулак": {
+    "team": "Адмирал",
+    "role": "нападающий",
+    "avg_shots": 3.86,
+    "goals": 4,
+    "streak_momentum": 1.05
+  },
+  "Канцеров": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 4.1,
+    "goals": 12,
+    "streak_momentum": 1.29
+  },
+  "Энэс": {
+    "team": "Динамо Минск",
+    "role": "нападающий",
+    "avg_shots": 3.34,
+    "goals": 2,
+    "streak_momentum": 1.71
+  },
+  "Вовченко": {
+    "team": "Металлург Мг",
+    "role": "нападающий",
+    "avg_shots": 3.66,
+    "goals": 8,
+    "streak_momentum": 1.12
+  },
+  "Гусев": {
+    "team": "Динамо Москва",
+    "role": "нападающий",
+    "avg_shots": 4.7,
+    "goals": 16,
+    "streak_momentum": 1.08
+  },
+  "Уил": {
+    "team": "Динамо Москва",
+    "role": "нападающий",
+    "avg_shots": 3.74,
+    "goals": 12,
+    "streak_momentum": 1.09
+  },
+  "Да Коста": {
+    "team": "Автомобилист",
+    "role": "нападающий",
+    "avg_shots": 3.84,
+    "goals": 8,
+    "streak_momentum": 1.05
+  }
+}

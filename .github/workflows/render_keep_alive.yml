@@ -1,0 +1,19 @@
+name: Spikebot Render Keep-Alive 24/7
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ping-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Keep Render Cloud Bot Warm
+        run: |
+          if [ -n "${{ secrets.RENDER_BOT_URL }}" ]; then
+            curl -fsS --max-time 20 "${{ secrets.RENDER_BOT_URL }}/health"
+            echo ""
+          else
+            echo "Set RENDER_BOT_URL secret to your https://khl-spikebot-vlaslovebot.onrender.com URL"
+          fi

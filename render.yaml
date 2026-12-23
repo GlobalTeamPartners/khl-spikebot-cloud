@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: khl-spikebot-vlaslovebot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        value: Vlaslovebot
+      - key: DIRECTOR_REPO
+        value: GlobalTeamPartners/remote-agents-control
+      - key: GITHUB_TOKEN
+        sync: false
