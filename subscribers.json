@@ -1,0 +1,27 @@
+{
+  "8538272428": {
+    "teams": [],
+    "bankroll": 50000,
+    "role": "owner_admin",
+    "vip": true,
+    "live_alerts": true
+  },
+  "173185967": {
+    "teams": [],
+    "bankroll": 50000,
+    "role": "partner_admin",
+    "vip": true,
+    "live_alerts": true
+  },
+  "76562163": {
+    "teams": [],
+    "bankroll": 50000,
+    "username": "Mixa_MK",
+    "first_name": "Михаил",
+    "role": "partner_admin",
+    "vip": true,
+    "live_alerts": true,
+    "can_broadcast_stats": true,
+    "api_key": "khl-pro-client-vip"
+  }
+}

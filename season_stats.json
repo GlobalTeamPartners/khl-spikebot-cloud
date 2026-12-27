@@ -1,0 +1,164 @@
+{
+  "Куньлунь Ред Стар": {
+    "shots_per_goal": 12.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.0,
+    "blocked_shots_per_game": 12.0
+  },
+  "Драконы": {
+    "shots_per_goal": 12.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.0,
+    "blocked_shots_per_game": 12.0
+  },
+  "Витязь": {
+    "shots_per_goal": 12.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.0,
+    "blocked_shots_per_game": 12.0
+  },
+  "Динамо М": {
+    "shots_per_goal": 13.1,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 52.0,
+    "blocked_shots_per_game": 11.8
+  },
+  "Динамо Мн": {
+    "shots_per_goal": 14.5,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 51.7,
+    "blocked_shots_per_game": 11.6
+  },
+  "Куньлунь РС": {
+    "shots_per_goal": 9.8,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 46.3,
+    "blocked_shots_per_game": 15.4
+  },
+  "Северсталь": {
+    "shots_per_goal": 15.2,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 47.9,
+    "blocked_shots_per_game": 11.4
+  },
+  "СКА": {
+    "shots_per_goal": 16.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.9,
+    "blocked_shots_per_game": 12.5
+  },
+  "Барыс": {
+    "shots_per_goal": 15.4,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 47.6,
+    "blocked_shots_per_game": 14.6
+  },
+  "Салават Юлаев": {
+    "shots_per_goal": 17.2,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 52.7,
+    "blocked_shots_per_game": 11.5
+  },
+  "ХК Сочи": {
+    "shots_per_goal": 15.2,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 43.8,
+    "blocked_shots_per_game": 15.9
+  },
+  "Амур": {
+    "shots_per_goal": 13.7,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 47.2,
+    "blocked_shots_per_game": 14.9
+  },
+  "Лада": {
+    "shots_per_goal": 14.2,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 48.3,
+    "blocked_shots_per_game": 14.0
+  },
+  "Трактор": {
+    "shots_per_goal": 15.7,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.7,
+    "blocked_shots_per_game": 12.6
+  },
+  "Сибирь": {
+    "shots_per_goal": 16.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 48.6,
+    "blocked_shots_per_game": 15.3
+  },
+  "Торпедо": {
+    "shots_per_goal": 11.1,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 47.4,
+    "blocked_shots_per_game": 13.8
+  },
+  "Локомотив": {
+    "shots_per_goal": 15.3,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 54.1,
+    "blocked_shots_per_game": 13.3
+  },
+  "Нефтехимик": {
+    "shots_per_goal": 14.7,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 46.7,
+    "blocked_shots_per_game": 14.6
+  },
+  "Спартак": {
+    "shots_per_goal": 16.3,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 53.6,
+    "blocked_shots_per_game": 12.3
+  },
+  "Авангард": {
+    "shots_per_goal": 13.3,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 54.5,
+    "blocked_shots_per_game": 13.1
+  },
+  "ЦСКА": {
+    "shots_per_goal": 14.1,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.8,
+    "blocked_shots_per_game": 14.0
+  },
+  "Адмирал": {
+    "shots_per_goal": 15.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 47.0,
+    "blocked_shots_per_game": 14.8
+  },
+  "Ак Барс": {
+    "shots_per_goal": 17.1,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 51.3,
+    "blocked_shots_per_game": 13.9
+  },
+  "Металлург Мг": {
+    "shots_per_goal": 8.0,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 51.9,
+    "blocked_shots_per_game": 12.2
+  },
+  "Динамо Минск": {
+    "shots_per_goal": 12.3,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.7,
+    "blocked_shots_per_game": 11.9
+  },
+  "Динамо Москва": {
+    "shots_per_goal": 10.1,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 52.2,
+    "blocked_shots_per_game": 13.9
+  },
+  "Автомобилист": {
+    "shots_per_goal": 13.6,
+    "avg_shots_per_game": 28.5,
+    "faceoff_win_rate": 50.8,
+    "blocked_shots_per_game": 12.7
+  }
+}
